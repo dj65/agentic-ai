@@ -1,0 +1,22 @@
+[project]
+name = "agentic-ai"
+version = "0.1.0"
+description = "A repository for Agentic AI projects"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-mcp-tools>=0.3.3",
+    "langgraph>=1.1.6",
+    "matplotlib>=3.10.8",
+    "nodeenv>=1.10.0",
+    "openai>=2.30.0",
+    "pandas>=3.0.2",
+    "pydantic>=2.12.5",
+    "websockets>=16.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyterlab"
+]
