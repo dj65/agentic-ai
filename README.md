@@ -4,7 +4,7 @@ This project demonstrates **tool calling with LangGraph** through an interactive
 
 ## 📋 Overview
 
-The [notebooks/property_tax.ipynb](notebooks/property_tax.ipynb) notebook showcases how to build agentic workflows using:
+The [notebooks/average_property_tax.ipynb](notebooks/average_property_tax.ipynb) notebook showcases how to build agentic workflows using:
 
 - **LangGraph**: A library for building stateful, multi-agent applications
 - **MCP (Model Context Protocol)**: Standardized protocol for connecting AI models with tools and data sources
@@ -143,13 +143,13 @@ Once your environment is set up and `LLM_HOST` is configured, you can run the no
 ### Option 1: Jupyter Lab
 
 ```bash
-jupyter lab notebooks/property_tax_website_navigation_search_calculation_and_report.ipynb
+jupyter lab notebooks/average_property_tax.ipynb
 ```
 
 ### Option 2: Jupyter Notebook
 
 ```bash
-jupyter notebook notebooks/property_tax_website_navigation_search_calculation_and_report.ipynb
+jupyter notebook notebooks/average_property_tax.ipynb
 ```
 
 ## 📁 Project Structure
@@ -160,7 +160,7 @@ agentic-ai/
 ├── pyproject.toml           # Project dependencies and configuration
 ├── Makefile                # Build automation commands
 ├── notebooks/
-│   └── property_tax_website_navigation_search_calculation_and_report.ipynb  # Main notebook
+│   └── average_property_tax.ipynb  # Main notebook
 └── README.md               # This file
 ```
 
