@@ -1,10 +1,10 @@
-# Agentic AI - Property Tax Website Navigation, Search, Calculation & Report
+# Agentic AI - Average Property Tax
 
-This project demonstrates **tool calling with LangGraph** through an interactive notebook that navigates property tax websites, searches for properties, calculates taxes, and generates reports.
+This project demonstrates **tool calling with LangGraph** through an interactive notebook that navigates property tax websites, searches for properties, calculates average taxes, and generates reports.
 
 ## 📋 Overview
 
-The `notebooks/property_tax_website_navigation_search_calculation_and_report.ipynb` notebook showcases how to build agentic workflows using:
+The [notebooks/property_tax.ipynb](notebooks/property_tax.ipynb) notebook showcases how to build agentic workflows using:
 
 - **LangGraph**: A library for building stateful, multi-agent applications
 - **MCP (Model Context Protocol)**: Standardized protocol for connecting AI models with tools and data sources
